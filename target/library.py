@@ -880,12 +880,12 @@ class VulkanHeadersTarget(base.CMakeStaticDependencyTarget):
 class VulkanLoaderTarget(base.CMakeStaticDependencyTarget):
     def __init__(self):
         super().__init__('vulkan-loader')
-        self.version = '1.4.357'
+        self.version = '1.4.370'
 
     def prepare_source(self, state: BuildState):
         state.download_source(
-            f'https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/v{self.version}.tar.gz',
-            '54fa49715782b919092c8353a8a7656180cad1a1b6879b61845e77c261edb2e7')
+            f'https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-{self.version}.0.tar.gz',
+            '9cee8f35624609197e5d9893867bd49b6be2c527099925bf782c916883abaff3')
 
     def configure(self, state: BuildState):
         state.options['APPLE_STATIC_LOADER'] = 'YES'
