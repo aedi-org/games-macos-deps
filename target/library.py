@@ -873,8 +873,8 @@ class VulkanHeadersTarget(base.CMakeStaticDependencyTarget):
 
     def prepare_source(self, state: BuildState):
         state.download_source(
-            'https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/v1.4.357.tar.gz',
-            '7dc0dbcf1d49dd3d7da3761c251c6097dfbaac475321a4a8a99269d3d5abecdc')
+            'https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz',
+            'e5c30210ffe513138552c12f5e3cc98224c9982df6ed93a4b7c76e7a8524ac1e')
 
 
 class VulkanLoaderTarget(base.CMakeStaticDependencyTarget):
