@@ -38,7 +38,7 @@ while test $# -gt 0 ; do
 		echo $exec_prefix
 	;;
 	--version)
-		echo 3.3.16
+		echo 3.3.17
 	;;
 	--cflags)
 		if test $includedir != /usr/include ; then
