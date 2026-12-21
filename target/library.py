@@ -405,8 +405,8 @@ class MikmodTarget(base.CMakeStaticDependencyTarget):
 
     def prepare_source(self, state: BuildState):
         state.download_source(
-            'https://downloads.sourceforge.net/project/mikmod/libmikmod/3.3.16/libmikmod-3.3.16.tar.gz',
-            '7b24e41468b0dfe7fae1104ae6a0d7c52e04a65e1851b268c7074e4d06685a53')
+            'https://downloads.sourceforge.net/project/mikmod/libmikmod/3.3.17/libmikmod-3.3.17.tar.gz',
+            '5bc13934eea726d6a8d6494ddce76b5a56a0388c1439bc48b857e384b164726b')
 
     def configure(self, state: BuildState):
         opts = state.options
